@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: #ffffff;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #ffffff;
+    color: #111827;
+  }
+  
+  .dark\:bg-gray-900 {
+    background-color: #111827 !important;
+  }
+  
+  .dark\:text-white {
+    color: #ffffff !important;
+  }
+}
